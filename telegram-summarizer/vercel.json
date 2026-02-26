@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/webhook.js": {
+      "maxDuration": 60
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cleanup",
+      "schedule": "0 6 * * *"
+    }
+  ]
+}
